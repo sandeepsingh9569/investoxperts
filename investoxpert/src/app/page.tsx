@@ -13,6 +13,11 @@ import { formatISTTimestamp } from "@/lib/formatters";
  * The page HTML is generated dynamically on the server with fresh snapshot metadata,
  * improving SEO, First Contentful Paint (FCP), and initial payload accuracy.
  */
+/**
+ * Forces Server-Side Rendering (SSR) on every incoming request in Next.js App Router.
+ * The page HTML is generated dynamically on the server with fresh snapshot metadata,
+ * improving SEO, First Contentful Paint (FCP), and initial payload accuracy.
+ */
 export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
